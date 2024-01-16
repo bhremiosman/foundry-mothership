@@ -2,9 +2,7 @@
  * Extend the basic ActorSheet with some very simple modifications
  * @extends {ActorSheet}
  */
-import {
-    DLCreatureSettings
-} from "../settings/creature-settings.js";
+import { DLCreatureSettings } from "../settings/creature-settings.js";
 
 export class MothershipCreatureSheet extends ActorSheet {
 
